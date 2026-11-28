@@ -1,0 +1,10 @@
+{
+  "name": "escrow-otc",
+  "version": "1.0.0",
+  "description": "Peer-to-peer token swap escrow: Solidity contract and a tested JavaScript model",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
